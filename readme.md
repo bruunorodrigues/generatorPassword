@@ -1,41 +1,68 @@
-Projeto sugerido: Gerador de Senhas Seguras
-Descrição
+# 🔐 Gerador de Senhas Seguras em Python
 
-Um programa que gera senhas aleatórias, seguindo critérios escolhidos pelo usuário.
-Exemplo: "Quero uma senha de 12 caracteres com letras maiúsculas, números e símbolos".
+Este projeto é um simples **gerador de senhas aleatórias** desenvolvido
+em Python.\
+O código utiliza letras minúsculas, maiúsculas, números e caracteres
+especiais para criar senhas fortes e seguras.
 
-Funcionalidades mínimas
+------------------------------------------------------------------------
 
-Perguntar:
+## 🚀 Funcionalidades
 
-Quantos caracteres (ex: 8, 12, 20).
+-   Gera senhas de **12 caracteres**.
+-   Inclui:
+    -   Letras minúsculas (a--z).
+    -   Letras maiúsculas (A--Z).
+    -   Números (0--9).
+    -   Caracteres especiais: `! @ # $ % ! & * .`
+-   Senhas são criadas de forma totalmente aleatória.
 
-Se deve incluir letras maiúsculas.
+------------------------------------------------------------------------
 
-Se deve incluir números.
+## 📂 Estrutura do Código
 
-Se deve incluir símbolos.
+-   `lower_rand_word()` → retorna uma letra **minúscula aleatória**.
+-   `upper_rand_word()` → retorna uma letra **maiúscula aleatória**.
+-   `special_char()` → retorna um **caractere especial aleatório**.
+-   `random_numb()` → retorna um **número aleatório de 0 a 9**.
+-   `executa()` → junta todos os elementos acima para gerar a senha
+    final.
 
-Retornar uma senha forte, ex:
+------------------------------------------------------------------------
 
-Sua senha: T9@eFz!3qLmP
+## ▶️ Como Usar
 
-O que você vai treinar
+1.  Clone ou copie o código para o seu computador.
+2.  Certifique-se de ter o **Python 3** instalado.
+3.  Execute o script no terminal:
 
-Manipulação de strings e arrays.
+``` bash
+python senha_segura.py
+```
 
-Uso de Math.random() para gerar caracteres aleatórios.
+4.  O programa exibirá uma senha gerada automaticamente, por exemplo:
 
-Validação de entrada (não permitir tamanho inválido).
+```{=html}
+<!-- -->
+```
+    A!b7G2e#k1L@
 
-Organização do código em funções reutilizáveis.
+------------------------------------------------------------------------
 
-Próximos níveis
+## 🔧 Melhorias Futuras
 
-Permitir gerar várias senhas de uma vez.
+-   Permitir escolher o **tamanho da senha**.
+-   Garantir que a senha contenha pelo menos **1 letra minúscula, 1
+    maiúscula, 1 número e 1 caractere especial**.
+-   Criar interface em linha de comando para personalização.
 
-Criar uma opção para salvar as senhas em um arquivo .txt (usando fs).
+------------------------------------------------------------------------
 
-Transformar em uma API com Express.js (GET /generate?length=12&type=full).
+## 📜 Licença
 
-Criar uma interface simples em HTML + JS para gerar no navegador.
+Este projeto é de uso livre para fins de estudo e aprendizado.
+
+---
+ 
+LinkedIn
+🔗 Conecte-se comigo no [LinkedIn](https://www.linkedin.com/in/bruno-rodrigues-923a61155)
